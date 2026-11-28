@@ -1,0 +1,9 @@
+{
+  "name": "diff-speed-entry",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "main.ts",
+  "scripts": {
+    "test": "node --experimental-strip-types main.ts"
+  }
+}
